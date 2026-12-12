@@ -1,5 +1,7 @@
 export default function Projects() {
   return (
-    <main></main>
+    <main>
+      <h1>My Projects</h1>
+    </main>
   );
 }
